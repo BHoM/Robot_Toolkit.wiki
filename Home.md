@@ -8,9 +8,9 @@ The Robot_Toolkit contains methods for Pushing and pulling various BHoM Objects 
 
 - For information about the structural conventions used in the BHoM please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
 
-- For comparison tables of the BHoM and Robot types and the level of implementation see [this page]()
+- For comparison tables of the BHoM and Robot types and the level of implementation see [this page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/BHoM-Robot-object-relations)
 
-- For a list of known issues please see [this page]()
+- For a list of known issues please see [this page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Known-issues)
 
 
-- For features of the adapter specific to Robot see [this page]()
+- For features of the adapter specific to Robot see [this page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Robot-specific-adapter-features)
