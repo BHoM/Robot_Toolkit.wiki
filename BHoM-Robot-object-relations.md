@@ -28,7 +28,7 @@ The following outlines what BHoM type that corresponds to each of the Robot type
 
 ### Section Properties
 
-When pushing a section property, the adapter first tries to create a standard section based on the name of the section. Which of the section data bases that will be used depends on the [RobotConfig](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Robot-specific-adapter-features#robotconfig). Bear in mind here that this will trump the numerical parameters of the section, that is, if the Section Name is equivalent to a standard section in Robot, the geometrical properties of the section being pushed will be ignored. 
+When pushing a section property, the adapter first tries to create a standard section based on the name of the section. Which of the section data bases that will be used depends on the [RobotConfig](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Robot-specific-adapter-features#databasesettings). Bear in mind here that this will trump the numerical parameters of the section, that is, if the Section Name is equivalent to a standard section in Robot, the geometrical properties of the section being pushed will be ignored. 
 
 #### Steel profiles
 
