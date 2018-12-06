@@ -6,15 +6,14 @@ There are some known limitations with the Robot object model that might make som
 ### Bars
 Missing properties:
 - Name
-- [Section Properties](#Section-Property) are completely lost
-- [Material](#Material) are completely lost
 
 ### Node Constraints
 Missing properties:
 - Translation and Rotation (X, Y, Z) properties will all be set to 'Fixed' (even 'Spring'!). Only property 'Free' will be set to 'Spring'
 
 ### Section Property
-- Section Properties assigned to bars are completely lost. 
+- Name. Some names sometimes gets changed slightly. (CHS 33.7x**4.0** => CHS 33.7x**4** etc.)
+- Some section property values gets changed slightly 
 
 ### Material
 - Material assigned to a bar is completely lost. 
