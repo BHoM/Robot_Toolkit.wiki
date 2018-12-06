@@ -5,7 +5,7 @@ There are some known limitations with the Robot object model that might make som
 
 ### Bars
 Missing properties:
-- Name is lost
+- Name
 - [Section Properties](#Section-Property) are completely lost
 - [Material](#Material) are completely lost
 
@@ -21,8 +21,14 @@ Missing properties:
 
 ### Releases
 Missing properties:
-- Names gets lost
-- Available Types: Fixed, FixedNegative, FixedPositive, Free
+- Name
+- ReleaseTypes: Fixed, FixedNegative, FixedPositive, Free
 
+### FEMesh
+_Not Implemented_
 
+### Panel Planar
+Missing properties:
+- Name
+- PanelType (Always returned as 'Slab') 
 
