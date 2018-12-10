@@ -2,15 +2,18 @@ The Robot_Toolkit contains methods for Pushing and pulling various BHoM Objects 
 
 ## General information
 
-- For general information about the BHoM adapter scheme please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/The-Adapter-Interface).
 
-- For general information about the adapters communication with structural packages please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
+- [Using the BHoM](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Using-the-BHoM#key-concept)
 
-- For information about the structural conventions used in the BHoM please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
+- [Structural Conventions](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
 
-- For comparison tables of the BHoM and Robot types and the level of implementation see [this page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/BHoM-Robot-object-relations)
+- [BHoM Adapter - General](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/The-Adapter-Interface).
 
-- For a list of known issues please see [this page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Known-issues)
+- [Structural Adapters](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
 
+- [Comparison tables of the BHoM and Robot types](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/BHoM-Robot-object-relations)
 
-- For features of the adapter specific to Robot see [this page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Robot-specific-adapter-features)
+- [Known issues](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Known-issues)
+
+- [Robot specific features](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/Robot-specific-adapter-features)
+
