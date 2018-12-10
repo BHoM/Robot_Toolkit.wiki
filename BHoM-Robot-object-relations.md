@@ -82,9 +82,9 @@ The following concrete profiles are supported in robot.... _To be written_
 
 |BHoM Type | Robot  Type | Default Axis |Notes | Implementation |
 |:-----------|:----------|:---------|:---|:---|
-| NodeReaction |   | Global | | <ul><li>[ ] Read </li></ul>  | 
-| NodeDisplacement |   | Global | |  <ul><li>[ ] Read </li></ul>  | 
-| BarForce |   | Local | |  <ul><li>[ ] Read </li></ul>  | 
+| NodeReaction |   | Global | | <ul><li>[x] Read </li></ul>  | 
+| NodeDisplacement |   | Global | |  <ul><li>[x] Read </li></ul>  | 
+| BarForce |   | Local | |  <ul><li>[x] Read </li></ul>  | 
 | BarDeformation |   | Local | |  <ul><li>[ ] Read </li></ul>  | 
 | BarStress |   | Local | |  <ul><li>[ ] Read </li></ul>  | 
 | BarStrain |   | Local | |  <ul><li>[ ] Read </li></ul>  | 
