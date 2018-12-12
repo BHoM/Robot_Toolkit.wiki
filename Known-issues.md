@@ -43,15 +43,15 @@ Limitations:
 - PanelType (Always set to 'Slab')
 
 ### Node Constraints
-Limitations:
-- Translation and Rotation (X, Y, Z) DOF type is always set to 'Fixed' (even 'Spring'!). Currently only DOF type 'Free' will be set to 'Spring' in Robot. This is to be fixed with this issue: [#158](https://github.com/BuroHappoldEngineering/Robot_Toolkit/issues/158)
+Limitations:  
+- Available DOF Types: Free, Spring, Fixed
 
 ### Bar Releases
 Missing properties:
 - Name  
 
 Limitations:  
-- Available DOF Types: Free, Spring, Fixed, FixedNegative, FixedPositive
+- Available DOF Types: Free, Spring, Fixed
 
 ### Rigid Links
 Read is _Not Implemented_
