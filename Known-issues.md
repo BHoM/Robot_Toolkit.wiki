@@ -7,27 +7,19 @@ There are some known limitations with the Robot object model that might make som
 Missing Properties:
 - Name
 
-### Node Constraints
-Missing properties:
-- Translation and Rotation (X, Y, Z) properties will all be set to 'Fixed' (even 'Spring'!). Only property 'Free' will be set to 'Spring' [#158](https://github.com/BuroHappoldEngineering/Robot_Toolkit/issues/158)
-
 ### Bars
 Missing properties:
 - Name
 
-### Section Property
-When pushing a section property, the adapter first tries to create a standard section based on the name of the section. Which of the section data bases that will be used depends on the RobotConfig. Read the [robot object relations page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/BHoM-Robot-object-relations#section-properties) for more details.  
+### Panel Planar
 Missing properties:
-- Name. Some names sometimes gets changed slightly. (CHS 33.7x**4.0** => CHS 33.7x**4** etc.)
-- Section property values might get changed if the properties of the pushed section doesn't match the section from the data base (as mentioned above).
+- Name
+
+### FEMesh
+_Not Implemented_
 
 ### Material
-Robot uses a set of standard materials and the material of pushed objects will be set to a material with a matching name  
-
-The following might get changed due to the above mentioned: 
-- YoungsModulus 
-- Density 
-- CoeffThermalExpansion 
+Note that Robot will try to use pre-existing materials if name of the assigned material matches the name of a material in Robot. This can lead to the following properties getting changed.  
 
 Missing properties:
 - DryDensity
@@ -35,16 +27,31 @@ Missing properties:
 - TensileYieldStrength
 - StrainAtYield
 
-### Releases
+### Section Property
+When pushing a section property, the adapter first tries to create a standard section based on the name of the section. Which of the section data bases that will be used depends on the RobotConfig. Read the [robot object relations page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/BHoM-Robot-object-relations#section-properties) for more details.  
 Missing properties:
-- Name
-- ReleaseTypes: Fixed, FixedNegative, FixedPositive, Free
+- Corner, toe and fillet radii
+- Weld size
+- Reinforcement (On concrete sections)
 
-### FEMesh
-_Not Implemented_
+Limitations:
+- Name. Some names sometimes gets changed slightly due to matching with pre-existing sections from the database. (CHS 33.7x**4.0** => CHS 33.7x**4** etc.)
+- Small changes on area and other values depending on area (due to missing radii and weld size properties) 
 
-### Panel Planar
+### Surface Property
+Limitations:
+- PanelType (Always set to 'Slab')
+
+### Node Constraints
+Limitations:
+- Translation and Rotation (X, Y, Z) DOF type is always set to 'Fixed' (even 'Spring'!). Currently only DOF type 'Free' will be set to 'Spring' in Robot. This is to be fixed with this issue: [#158](https://github.com/BuroHappoldEngineering/Robot_Toolkit/issues/158)
+
+### Bar Releases
 Missing properties:
-- Name
-- PanelType (Always returned as 'Slab') 
+- Name  
 
+Limitations:  
+- Available DOF Types: Free, Spring, Fixed, FixedNegative, FixedPositive
+
+### Rigid Links
+Read is _Not Implemented_
