@@ -19,7 +19,7 @@ Missing properties:
 _Not Implemented_
 
 ### Material
-Note that Robot will try to use pre-existing materials if name of the assigned material matches the name of a material in Robot. This can lead to the following properties getting changed.  
+Note that Robot will try to use pre-existing materials if name of the assigned material matches the name of a material in Robot. 
 
 Missing properties:
 - DryDensity
