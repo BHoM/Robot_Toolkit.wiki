@@ -1,15 +1,20 @@
-# Known issues and limitations
 For general issues identified and planned to be fixed see [the issue page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/issues).
 
 There are some known limitations with the Robot object model that might make some information get lost when pushing to the software. The known limitations are outlined below.
 
+It is important that **all unique** section properties, materials, constraints and releases have a **unique name**, to be able to push all objects to Robot. Objects with the same name will be treated as the same object.
+
 ### Nodes
 Missing Properties:
-- Name
+- Name  
+
+[Node constraints](#Node-Constraints) below
 
 ### Bars
 Missing properties:
-- Name
+- Name  
+
+[Bar releases](#Bar-Releases), [materials](#Materials) and [Section properties](#Section-Properties) below
 
 ### Panel Planar
 Missing properties:
@@ -36,7 +41,7 @@ Missing properties:
 
 Limitations:
 - Name. Some names sometimes gets changed slightly due to matching with pre-existing sections from the database. (CHS 33.7x**4.0** => CHS 33.7x**4** etc.)
-- Small changes on area and other values depending on area (due to missing radii and weld size properties) 
+- Area and other related constants might get slightly changed due to the above mentioned missing radii and weld size properties
 
 ### Surface Property
 Limitations:
