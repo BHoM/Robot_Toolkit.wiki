@@ -32,7 +32,7 @@ When pushing a section property, the adapter first tries to create a standard se
 
 #### Steel profiles
 
-If a matching Standard section can't be found the following parametric section will get created. Not that some properties such as
+If a matching Standard section can't be found the following parametric section will get created. Note that some properties such as
 - Corner, toe and fillet radii
 - Weld size
 
