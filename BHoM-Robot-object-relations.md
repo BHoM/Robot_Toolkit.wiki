@@ -40,15 +40,15 @@ will be lost when creating these parametric sections.
 
 |BHoM Type | Robot Type | Notes | Implementation |
 |:---|:---|:---|:---|
-| AngleProfile |   |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| AngleProfile | _NotSupported_ | This section can be created but is not fully supported by Robot. The section can be displayed but will have section constants set to 0 |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BoxProfile |  Rectangular  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ChannelProfile |  C-Shape  |   |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | CircleProfile|  Tube - Solid  |   |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | FabricatedBoxProfile | Box-III  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| FabricatedISectionProfile | I-monosym.  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul> |
+| FabricatedISectionProfile | I-monosymmetric  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul> |
 | FreeFormProfile | _NotSupported_ | Area, moment of inertia and other properties will still be assigned as a custom section |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | GeneralisedFabricatedBoxProfile |  Box-III  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
-| ISectionProfile|  I-bisym.  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| ISectionProfile|  I-bisymmetric  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | KiteProfile | _NotSupported_  | Area, moment of inertia and other properties will still be assigned as a custom section  |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RectangleProfile | Rectanular - Solid  |   |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
 | TSectionProfile |  T-Shape  |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -57,7 +57,15 @@ will be lost when creating these parametric sections.
 
 #### Concrete profiles
 
-The following concrete profiles are supported in robot.... _To be written_
+The following concrete profiles are supported in robot:
+|BHoM Type | Robot Type | Notes | Implementation |
+|:---|:---|:---|:---|
+| RectangleProfile | Rectangular |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
+| CircleProfile | Circular |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
+| FabricatedISectionProfile | I-monosymmetric |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
+| ISectionProfile | I-bisymmetric |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
+| FreeFormProfile | _NotSupported_ | Area, moment of inertia and other properties will still be assigned as a custom section |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
+| TSectionProfile | T-Shape |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
 
 ## Loading
 
