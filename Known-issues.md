@@ -59,4 +59,4 @@ Limitations:
 - Available DOF Types: Free, Spring, Fixed
 
 ### Rigid Links
-Read is _Not Implemented_
+While BHoM `LinkConstraint` implements 12 different constraint types (`XtoX XtoYY XtoZZ XXtoXX YtoXX YtoY YtoZZ YYtoYY ZtoXX ZtoYY ZtoZ ZZtoZZ`), RobotOM only implements 6 in the `IRobotNodeRigidLinkData` (`RX RY RZ UX UY UZ`).
