@@ -1,4 +1,4 @@
-The Robot_Toolkit contains methods for Pushing and pulling various BHoM Objects to Autodesk Robot. The toolkit is built and tested for Robot 2018.
+The Robot_Toolkit contains methods for Pushing and pulling various BHoM Objects to Autodesk Robot. The toolkit is built and tested for Robot 2018 and Robot 2019.
 
 ## General information
 
