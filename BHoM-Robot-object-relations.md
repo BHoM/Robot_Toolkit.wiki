@@ -96,9 +96,13 @@ The following concrete profiles are supported in robot:
 | NodeReaction |   | Global | | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement |   | Global | |  <ul><li>[x] Read </li></ul>  | 
 | BarForce |   | Local | |  <ul><li>[x] Read </li></ul>  | 
-| BarDeformation |   | Local | |  <ul><li>[ ] Read </li></ul>  | 
-| BarStress |   | Local | |  <ul><li>[ ] Read </li></ul>  | 
+| BarDisplacement |   | Global | |  <ul><li>[x] Read </li></ul>  | 
+| BarDeformation |   | Local | |  <ul><li>[x] Read </li></ul>  | 
+| BarStress |   | Local | |  <ul><li>[x] Read </li></ul>  | 
 | BarStrain |   | Local | |  <ul><li>[ ] Read </li></ul>  | 
-| MeshResults |   | Local |  |  <ul><li>[x] Read </li></ul>  | 
-| GlobalReactions |   | Global |   |  <ul><li>[ ] Read </li></ul>  | 
+| MeshStress |   | Local |  |  <ul><li>[x] Read </li></ul>  | 
+| MeshForce |   | Local |  |  <ul><li>[x] Read </li></ul>  |
+| MeshVonMises |   | Local |  |  <ul><li>[x] Read </li></ul>  |
+| MeshDisplacement |   | Global |  |  <ul><li>[x] Read </li></ul>  |
+| GlobalReactions |   | Global |   |  <ul><li>[x] Read </li></ul>  | 
 | ModalDynamics |   | - | |  <ul><li>[ ] Read </li></ul>  | 
