@@ -16,7 +16,7 @@ Missing properties:
 
 [Bar releases](#Bar-Releases), [materials](#Materials) and [Section properties](#Section-Properties) below
 
-### Panel Planar
+### Panel
 Missing properties:
 - Name
 
