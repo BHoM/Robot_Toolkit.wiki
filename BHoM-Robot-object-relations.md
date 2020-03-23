@@ -46,14 +46,12 @@ will be lost when creating these parametric sections.
 | CircleProfile|  Tube - Solid  |   |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | FabricatedBoxProfile | Box-III  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | FabricatedISectionProfile | I-monosymmetric  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul> |
-| FreeFormProfile | _NotSupported_ | Area, moment of inertia and other properties will still be assigned as a custom section |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | GeneralisedFabricatedBoxProfile |  Box-III  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
 | ISectionProfile|  I-bisymmetric  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| KiteProfile | _NotSupported_  | Area, moment of inertia and other properties will still be assigned as a custom section  |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RectangleProfile | Rectanular - Solid  |   |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
 | TSectionProfile |  T-Shape  |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | TubeProfile |  Tube - Holow  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ZSectionProfile |  _NotSupported_  |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| _All other profiles_ |  _NotSupported_  | Area, moment of inertia and other properties will still be assigned as a custom section |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 #### Concrete profiles
 
@@ -63,10 +61,10 @@ The following concrete profiles are supported in robot:
 |:---|:---|:---|:---|  
 | RectangleProfile | Rectangular |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
 | CircleProfile | Circular |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
-| FabricatedISectionProfile | I-monosymmetric |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
+| FabricatedISectionProfile | I-monosymmetric |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
 | ISectionProfile | I-bisymmetric |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
-| FreeFormProfile | _NotSupported_ | Area, moment of inertia and other properties will still be assigned as a custom section |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
-| TSectionProfile | T-Shape |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
+| TSectionProfile | T-Shape |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| _All other profiles_ |  _NotSupported_ or _NotImplemented_ | Area, moment of inertia and other properties will still be assigned as a custom section |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Loading
 
