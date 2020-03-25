@@ -26,11 +26,19 @@ Missing properties:
 ### Material
 Note that Robot will try to use pre-existing materials if name of the assigned material matches the name of a material in Robot. 
 
+#### Steel
 Missing properties:
-- DryDensity
-- CompressiveYieldStrength
-- TensileYieldStrength
-- StrainAtYield
+- YeildStress
+- UltimateStress
+- EmbodiedCarbon
+
+#### Concrete
+Missing properties:
+- CylinderStrength
+- CubeStrength
+- EmbodiedCarbon
+
+**All other materials not yet supported!**
 
 ### Section Property
 When pushing a section property, the adapter first tries to create a standard section based on the name of the section. Which of the section data bases that will be used depends on the RobotConfig. Read the [robot object relations page](https://github.com/BuroHappoldEngineering/Robot_Toolkit/wiki/BHoM-Robot-object-relations#section-properties) for more details.  
