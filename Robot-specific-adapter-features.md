@@ -1,3 +1,14 @@
+## Robot labels
+
+Any property type object will use its name as its label name. Therefore it is important that all properties being pushed has a name defined, and that this is unique.
+
+Property objects include:
+- SectionProperties
+- SurfaceProperties
+- Materials
+- Supports
+- BarReleases
+- LinkConstraints
 
 ## RobotConfig
 
