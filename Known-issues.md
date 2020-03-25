@@ -21,7 +21,7 @@ Missing properties:
 - Name
 
 ### FEMesh
-_Not Implemented_
+
 
 ### Material
 Note that Robot will try to use pre-existing materials if name of the assigned material matches the name of a material in Robot. 
