@@ -78,7 +78,7 @@ The following concrete profiles are supported in robot:
 | PointDisplacement | Imposed displacement |  | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul> | 
 | PointAcceleration | Imposed acceleration | | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointVelocity | Imposed velocity || <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| BarUniformlyDistributedLoad | Uniform load | | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| BarUniformlyDistributedLoad | Uniform load/Uniform Moment | If both the Force and Moment vector has been set, two loads will be created in Robot for one BHoM load. | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarVaryingDistributedLoad | Trazoidel load (2p/3p/4p) | | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarPointLoad | Bar Force |  | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarPrestressLoad | Dilatation |  | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
