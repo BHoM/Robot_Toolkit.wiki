@@ -1,19 +1,19 @@
-The following outlines what BHoM type that corresponds to each of the Robot types supported
+The following outlines what BHoM type that corresponds to each of the RFEM types supported
 
 ## Elements
 
-|BHoM type | Robot type | Notes | Implementation |
+|BHoM type | RFEMtype | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
 | Bar  | Bar | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | Node | Node | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | FeMesh |  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| RigidLink | Rigid Link  | BHoM - Robot relation: XtoX - UX; YtoY - UY; ZtoZ - UZ; XXtoXX - RX; YYtoYY - RY; ZZtoZZ - RZ | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| RigidLink | Rigid Link  | BHoM - RFEMrelation: XtoX - UX; YtoY - UY; ZtoZ - UZ; XXtoXX - RX; YYtoYY - RY; ZZtoZZ - RZ | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Panel | Panel | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[ ] Delete </li></ul>  | 
-| Surface | _NotSupported_ | The Robot adapter can not currently handle free-form panels as surfaces. Try meshing the surface and turn it into an FEMesh before pushing to Robot. | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Surface | _NotSupported_ | The RFEMadapter can not currently handle free-form panels as surfaces. Try meshing the surface and turn it into an FEMesh before pushing to RFEM. | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Properties
 
-|BHoM type | Robot type | Notes | Implementation |
+|BHoM type | RFEM type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
 | Material | Material |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | SteelSection | Standard or Parameteric Section | see [Section Properties](#Section-Properties) for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
@@ -39,7 +39,7 @@ If a matching Standard section can't be found the following parametric section w
 
 will be lost when creating these parametric sections.
 
-|BHoM Type | Robot Type | Notes | Implementation |
+|BHoM Type | RFEM Type | Notes | Implementation |
 |:---|:---|:---|:---|
 | AngleProfile | _NotSupported_ | This section can be created but is not fully supported by Robot. The section can be displayed but will have section constants set to 0 |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BoxProfile |  Rectangular  |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -58,7 +58,7 @@ will be lost when creating these parametric sections.
 
 The following concrete profiles are supported in robot:  
 
-|BHoM Type | Robot Type | Notes | Implementation |  
+|BHoM Type | RFEM Type | Notes | Implementation |  
 |:---|:---|:---|:---|  
 | RectangleProfile | Rectangular |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
 | CircleProfile | Circular |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
@@ -69,7 +69,7 @@ The following concrete profiles are supported in robot:
 
 ## Loading
 
-|BHoM Type | Robot  Type | Notes | Implementation |
+|BHoM Type | RFEM Type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
 | Loadcase | Load Case | Loadcase can not have the same number as any other load case or load combination | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | LoadCombination | Load Case Combination | Load combination can not have the same number as any other load case or load combination | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
@@ -90,7 +90,7 @@ The following concrete profiles are supported in robot:
 
 ## Results
 
-|BHoM Type | Robot  Type | Default Axis |Notes | Implementation |
+|BHoM Type | RFEM Type | Default Axis |Notes | Implementation |
 |:-----------|:----------|:---------|:---|:---|
 | NodeReaction |   | Global | | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement |   | Global | |  <ul><li>[x] Read </li></ul>  | 
