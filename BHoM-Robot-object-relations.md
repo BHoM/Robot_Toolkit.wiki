@@ -9,7 +9,7 @@ The following outlines what BHoM type that corresponds to each of the Robot type
 | FeMesh |  |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RigidLink | Rigid Link  | BHoM - Robot relation: XtoX - UX; YtoY - UY; ZtoZ - UZ; XXtoXX - RX; YYtoYY - RY; ZZtoZZ - RZ | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Panel | Panel | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[ ] Delete </li></ul>  | 
-| Surface | _NotSupported_ | The Robot adapter can not currently handle free-form panels as surfaces. Try meshing the surface and turn it into an FEMesh before pushing to RFEM. | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Surface | _NotSupported_ | The Robot adapter can not currently handle free-form panels as surfaces. Try meshing the surface and turn it into an FEMesh before pushing to Robot. | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Properties
 
