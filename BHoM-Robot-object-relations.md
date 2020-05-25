@@ -15,7 +15,7 @@ The following outlines what BHoM type that corresponds to each of the Robot type
 
 |BHoM type | Robot type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| Material | Material |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| IMaterialFragment | Material | see [Materials](#Materials) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | SteelSection | Standard or Parameteric Section | see [Section Properties](#Section-Properties) for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | ConcreteSection | Parametric Section  | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | ExplicitSection | _NotImplemented_ | |<ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -26,6 +26,16 @@ The following outlines what BHoM type that corresponds to each of the Robot type
 | Waffle | Thickness - Orthotropic | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Ribbed | Thickness - Orthotropic | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | LinkConstraint | Rigid Link Condition | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+
+### Materials
+|BHoM type | Robot type | Robot material type | Notes | Implementation |
+|:-----------|:----------|:---------|:---------|:---|
+| Steel | Material | Steel | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Concrete | Material | Concrete | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Aluminium | Material | Aluminum | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Timber | Material | Timber | <ul>Due to limitations in the Material model for orthotropic Timber materials in Robot, the following assumptions have been made when converting the BHoM material to Robot:<li> Youngs modulus is set to the x-component of the vector in the BHoM material.</li><li> Youngs modulus transversal is set to the average of the y and z-component of the vector in the BHoM material</li><li>The ShearModulus (G) is set to the average value of all components of the vector in the BHoM material</li><li>The Thermal Expansion Coefficient is set to the x-component of the vector in the BHoM material</li><li> Poissons Ratio is ignored for timber materials.</li></ul> |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  |
+| GenericIsotropicMaterial | Material | Other | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GenericOrthotropicMaterial | Material | Other | Robot does not support generic orthotropic materials. Material pushed will be treated as an isotropic material, only taking the x-component of the values into acount. This means the y and z-components of the vectors for YoungsModulus, ShearModulus, PoissonsRatio and ThermalExpansionCoeff will be ignored. |<ul><li>[x] Create</li><li>[ ] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
 ### Section Properties
 
